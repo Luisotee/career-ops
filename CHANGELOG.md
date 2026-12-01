@@ -1,5 +1,27 @@
 # Changelog
 
+## [1.42.0](https://github.com/career-ops-hq/career-ops/compare/career-ops-v1.41.0...career-ops-v1.42.0) (2026-12-01)
+
+
+### Features
+
+* **attach-pdf:** attach a CV made outside career-ops to its tracker row ([#8066](https://github.com/career-ops-hq/career-ops/issues/8066)) ([8f2ee19](https://github.com/career-ops-hq/career-ops/commit/8f2ee198bd183eef4c8fc8ff674eb96f41c451ba))
+* **employers:** 53 more Workday career sites, each checked live ([#8203](https://github.com/career-ops-hq/career-ops/issues/8203)) ([40835dc](https://github.com/career-ops-hq/career-ops/commit/40835dc75ae4bbef841b67ca5a693c6446a11954))
+* **generate-pdf:** measure and report the page fill of a one-page CV ([#8078](https://github.com/career-ops-hq/career-ops/issues/8078)) ([fd232bf](https://github.com/career-ops-hq/career-ops/commit/fd232bffc307360792310def846ba6729b2950ea))
+* **google:** opt-in read of the public jobs/feed.xml ([#8184](https://github.com/career-ops-hq/career-ops/issues/8184)) ([f2d2f24](https://github.com/career-ops-hq/career-ops/commit/f2d2f241eff446970df89d591e4065ff2373b262))
+* **plan-ics:** write the interview/plan time blocks as an .ics calendar file ([#8076](https://github.com/career-ops-hq/career-ops/issues/8076)) ([d94888a](https://github.com/career-ops-hq/career-ops/commit/d94888af7ae23666ad424dab7c5041eeb5ecf747))
+
+
+### Bug Fixes
+
+* **batch:** queue a job only from an employer or ATS URL, and list more job boards ([#8147](https://github.com/career-ops-hq/career-ops/issues/8147)) ([0a1641e](https://github.com/career-ops-hq/career-ops/commit/0a1641e2bdf3fd4c627aeb1a95bc79af25cae444))
+* **closing-soon:** read a date after a two-word lead-in like 'is on' ([#8188](https://github.com/career-ops-hq/career-ops/issues/8188)) ([b657022](https://github.com/career-ops-hq/career-ops/commit/b6570221cec1befb2bf249855496a0ed2b6e0053))
+* **i18n:** add GitHub evidence freshness and the dealbreaker gate to localized evaluation modes ([#8186](https://github.com/career-ops-hq/career-ops/issues/8186)) ([6ac67d7](https://github.com/career-ops-hq/career-ops/commit/6ac67d7249d4f60240fa3b889cf49ab378f7c589))
+* **negotiation-roi:** read a reduction to minutes in minutes, not hours ([#8199](https://github.com/career-ops-hq/career-ops/issues/8199)) ([01b14ac](https://github.com/career-ops-hq/career-ops/commit/01b14ac3b807d196778f20ba820f8978d1507c45))
+* **providers:** wellfound reads the paginated company job list, not the 10-job preview next to it ([#8182](https://github.com/career-ops-hq/career-ops/issues/8182)) ([1688f11](https://github.com/career-ops-hq/career-ops/commit/1688f1158a1b2752846aca5f8beeeac5a3611adb))
+* **scan-hn:** keep a posting whose Gemini reply has a list or a number ([#8187](https://github.com/career-ops-hq/career-ops/issues/8187)) ([27c82a2](https://github.com/career-ops-hq/career-ops/commit/27c82a28757f9020decb5404ea368c55239faf5a))
+* **scan:** add salary_filter.min_by_currency so a floor applies per currency ([#6200](https://github.com/career-ops-hq/career-ops/issues/6200)) ([ae6481c](https://github.com/career-ops-hq/career-ops/commit/ae6481c310e4290b5aedc4885d4577a043fb97ef))
+
 ## [1.41.0](https://github.com/career-ops-hq/career-ops/compare/career-ops-v1.40.0...career-ops-v1.41.0) (2026-12-01)
 
 

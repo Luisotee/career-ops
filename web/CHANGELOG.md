@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.20.0](https://github.com/career-ops-hq/career-ops/compare/web-v0.19.0...web-v0.20.0) (2026-12-01)
+
+
+### Features
+
+* **attach-pdf:** attach a CV made outside career-ops to its tracker row ([#8066](https://github.com/career-ops-hq/career-ops/issues/8066)) ([8f2ee19](https://github.com/career-ops-hq/career-ops/commit/8f2ee198bd183eef4c8fc8ff674eb96f41c451ba))
+
 ## [0.19.0](https://github.com/career-ops-hq/career-ops/compare/web-v0.18.0...web-v0.19.0) (2026-12-01)
 
 
